@@ -1,16 +1,58 @@
-# React + Vite
+# Interview Gym — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> React frontend for the [Interview Gym](https://github.com/azazzillo/interview-gym) platform — an AI-powered tool for technical interview preparation.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Voice Interview Simulation** — real interview experience with microphone input and camera feed; the AI interviewer listens, responds, and evaluates your answers
+- **Code Review via GitHub** — paste a repo link, get AI-generated tasks and feedback
+- **Results & Feedback** — view AI evaluation of your answers in real time
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+| Tool | Purpose |
+|---|---|
+| React | UI framework |
+| Vite | Build tool |
+| Tailwind CSS | Styling |
+| Web Speech API / MediaStream | Voice input & camera access |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+
+- Backend running at `http://localhost:8000` → [interview-gym](https://github.com/azazzillo/interview-gym)
+
+### Install & Run
+
+```bash
+git clone https://github.com/azazzillo/interview-gym-frontend.git
+cd interview-gym-frontend
+npm install
+npm run dev
+```
+
+App will be available at `http://localhost:5173`
+
+> **Note:** the app requires access to your microphone and camera for the interview simulation. Allow permissions when prompted by the browser.
+
+### Environment Variables
+
+Create a `.env` file in the root:
+
+```env
+VITE_API_URL=http://localhost:8800
+```
+
+---
+
+## 🔗 Related
+
+- Backend: [azazzillo/interview-gym](https://github.com/azazzillo/interview-gym)
+
+---
+
